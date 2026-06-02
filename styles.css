@@ -1,0 +1,144 @@
+/* 
+Color principal o primario: #1b66ff
+Colores de enfasis o secundario:#412a9c 
+Color de fondo: #0d192b
+Color de texto: #fffcf7
+*/
+body{
+    background-color: #000511;
+    font-family:'Open Sans',sans-serif;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-inline: 50px;
+    margin-bottom: 40px;
+    }
+h1{
+    color: #fffcf7;
+}
+h2{
+    color: #fffcf7;
+}
+nav{
+     display: flex;
+     gap: 10px;
+      
+     
+}
+main{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+nav a{
+   
+    color: #fffcf7;
+    margin-right: 20px;
+    width: 150px;
+    padding: 10px;
+    background-color:#2b0da3;
+    border-radius: 15px;
+    text-align: center;
+    text-decoration: none;
+    /*transition: box-shadow 0.3s ease,border 0.3s ease;*/
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    transition: border 0.3s ease, transform 0.3s ease;
+    
+}
+nav a:hover{
+    transform: translateY(-5px);
+    /*box-shadow: 0 8px 16px rgba(0,0,0,0.2);*/
+    background-color: #412a9c5b;
+    border-color: #412a9c;
+}
+
+.bio{
+    font-family: 'Host Grotesk',sans-serif;
+    color: #fffcf7;
+    
+}
+.card{
+    padding: 50px;
+    margin: 0 auto;
+    border-radius: 25px;
+    width: 700px;
+    border: 5px solid transparent;
+    transition: box-shadow 0.3s ease,border 0.3s ease;
+
+}
+.card:hover{ 
+    box-shadow: 0 12px 16px rgba (0, 0, 0,0.2);
+    border: 5px solid #fffcf7;
+    
+}
+.mi-foto{
+    display: flex;
+    width: 250px;
+    border-radius: 25px;
+    margin: 0 auto;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    
+}
+.mi-foto:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(30, 11, 102, 0.2);
+}
+
+#mi-biografia{
+    
+    background-color: #2b0da3;
+    text-align: center;
+}
+#mi-serie-favorita{
+      
+    background-color:#412a9c;
+}
+#mi-anime-favorito{
+    
+     background-color: #3e6491;
+}
+#mi-deporte-favorito{
+      
+    background-color: #1b66ff;
+}
+
+footer{
+    font-family: 'Host Grotesk',sans-serif;
+    color: #fffcf7;
+    display: flex;
+    gap: 15px;
+    width: 900px;
+    flex-wrap: wrap;
+    margin: 0 auto;
+    justify-content: center;
+    
+    
+}
+.enlace-footer-a{
+    display: inline-block;
+    color: #fffcf7;
+    text-decoration: none;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+.enlace-footer-a:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    color: #f8daa7;
+}
+.section-uno-tres{
+    width: 270px;
+    text-decoration: underline;
+        
+}
+.section-4{
+    width: 700px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin: 0 auto;
+}
+.div-4{
+text-align: center;
+}
